@@ -1,5 +1,5 @@
 {
-  "updated_at": "24-Dec-2026 10:15 AM IST",
+  "updated_at": "24-Dec-2026 05:23 PM IST",
   "total_scanned": 494,
   "diamond_count": 11,
   "stocks": [
@@ -5440,7 +5440,7 @@
       "name": "Sona BLW Precision Forgings Ltd.",
       "industry": "Automobile and Auto Components",
       "price": 973.95,
-      "turnover_cr": 176.56,
+      "turnover_cr": 176.54,
       "quant_score": 75,
       "rating": 4,
       "stars": "\u2b50\u2b50\u2b50\u2b50",
@@ -5819,7 +5819,7 @@
           "high": 982.8,
           "low": 968.6,
           "close": 973.95,
-          "volume": 1222234
+          "volume": 1217454
         }
       ]
     },
@@ -7768,7 +7768,7 @@
       "name": "Punjab National Bank",
       "industry": "Financial Services",
       "price": 142.49,
-      "turnover_cr": 352.43,
+      "turnover_cr": 352.38,
       "quant_score": 75,
       "rating": 4,
       "stars": "\u2b50\u2b50\u2b50\u2b50",
@@ -8147,7 +8147,7 @@
           "high": 144.65,
           "low": 141.51,
           "close": 142.49,
-          "volume": 16048308
+          "volume": 15980405
         }
       ]
     },
@@ -13200,7 +13200,7 @@
       "name": "Aditya Birla Capital Ltd.",
       "industry": "Financial Services",
       "price": 401.85,
-      "turnover_cr": 106.98,
+      "turnover_cr": 106.95,
       "quant_score": 67,
       "rating": 4,
       "stars": "\u2b50\u2b50\u2b50\u2b50",
@@ -13579,7 +13579,7 @@
           "high": 406.15,
           "low": 399.4,
           "close": 401.85,
-          "volume": 1123366
+          "volume": 1107940
         }
       ]
     },
@@ -17080,7 +17080,7 @@
       "name": "ICICI Lombard General Insurance Company Ltd.",
       "industry": "Financial Services",
       "price": 1662.5,
-      "turnover_cr": 109.31,
+      "turnover_cr": 109.27,
       "quant_score": 65,
       "rating": 4,
       "stars": "\u2b50\u2b50\u2b50\u2b50",
@@ -17090,7 +17090,7 @@
       "width_pct": 0.044,
       "comp_ratio": "14%",
       "dist_tc_pct": 0.02,
-      "rvol": 0.96,
+      "rvol": 0.95,
       "rs_score": 8.42,
       "dma_50": 1664.2,
       "ema_20": 1669.98,
@@ -17459,7 +17459,7 @@
           "high": 1674.8,
           "low": 1648.0,
           "close": 1662.5,
-          "volume": 628498
+          "volume": 623392
         }
       ]
     },
@@ -18244,7 +18244,7 @@
       "name": "Max Financial Services Ltd.",
       "industry": "Financial Services",
       "price": 1420.0,
-      "turnover_cr": 89.39,
+      "turnover_cr": 89.34,
       "quant_score": 65,
       "rating": 4,
       "stars": "\u2b50\u2b50\u2b50\u2b50",
@@ -18254,7 +18254,7 @@
       "width_pct": 0.143,
       "comp_ratio": "21%",
       "dist_tc_pct": 0.07,
-      "rvol": 0.41,
+      "rvol": 0.4,
       "rs_score": -1.66,
       "dma_50": 1346.92,
       "ema_20": 1404.62,
@@ -18623,7 +18623,7 @@
           "high": 1433.6,
           "low": 1400.3,
           "close": 1420.0,
-          "volume": 255072
+          "volume": 248597
         }
       ]
     },
@@ -24064,7 +24064,7 @@
       "name": "Aurobindo Pharma Ltd.",
       "industry": "Healthcare",
       "price": 1928.5,
-      "turnover_cr": 231.92,
+      "turnover_cr": 231.75,
       "quant_score": 60,
       "rating": 3,
       "stars": "\u2b50\u2b50\u2b50",
@@ -24074,7 +24074,7 @@
       "width_pct": 0.0,
       "comp_ratio": "0%",
       "dist_tc_pct": 0.0,
-      "rvol": 0.98,
+      "rvol": 0.96,
       "rs_score": 14.04,
       "dma_50": 1789.53,
       "ema_20": 1893.02,
@@ -24443,7 +24443,7 @@
           "high": 1940.0,
           "low": 1917.0,
           "close": 1928.5,
-          "volume": 1173163
+          "volume": 1155146
         }
       ]
     },
@@ -24840,7 +24840,7 @@
       "name": "Phoenix Mills Ltd.",
       "industry": "Realty",
       "price": 2296.9,
-      "turnover_cr": 172.2,
+      "turnover_cr": 172.05,
       "quant_score": 60,
       "rating": 3,
       "stars": "\u2b50\u2b50\u2b50",
@@ -24850,7 +24850,7 @@
       "width_pct": 0.026,
       "comp_ratio": "3%",
       "dist_tc_pct": 0.01,
-      "rvol": 0.74,
+      "rvol": 0.73,
       "rs_score": 17.66,
       "dma_50": 2148.05,
       "ema_20": 2255.78,
@@ -25219,7 +25219,7 @@
           "high": 2317.9,
           "low": 2277.7,
           "close": 2296.9,
-          "volume": 558404
+          "volume": 545338
         }
       ]
     },
@@ -25616,7 +25616,7 @@
       "name": "ABB India Ltd.",
       "industry": "Capital Goods",
       "price": 7570.0,
-      "turnover_cr": 189.24,
+      "turnover_cr": 189.15,
       "quant_score": 60,
       "rating": 3,
       "stars": "\u2b50\u2b50\u2b50",
@@ -25626,7 +25626,7 @@
       "width_pct": 0.053,
       "comp_ratio": "12%",
       "dist_tc_pct": 0.03,
-      "rvol": 0.63,
+      "rvol": 0.62,
       "rs_score": 8.57,
       "dma_50": 7025.53,
       "ema_20": 7391.01,
@@ -25995,7 +25995,7 @@
           "high": 7619.5,
           "low": 7532.5,
           "close": 7570.0,
-          "volume": 156960
+          "volume": 154678
         }
       ]
     },
@@ -34152,7 +34152,7 @@
       "name": "Avenue Supermarts Ltd.",
       "industry": "Consumer Services",
       "price": 3430.0,
-      "turnover_cr": 121.61,
+      "turnover_cr": 121.47,
       "quant_score": 55,
       "rating": 3,
       "stars": "\u2b50\u2b50\u2b50",
@@ -34162,7 +34162,7 @@
       "width_pct": 0.064,
       "comp_ratio": "16%",
       "dist_tc_pct": 0.03,
-      "rvol": 0.7,
+      "rvol": 0.68,
       "rs_score": -9.82,
       "dma_50": 3429.02,
       "ema_20": 3503.07,
@@ -34531,7 +34531,7 @@
           "high": 3465.0,
           "low": 3401.6,
           "close": 3430.0,
-          "volume": 249487
+          "volume": 241660
         }
       ]
     },
@@ -39972,7 +39972,7 @@
       "name": "Solar Industries India Ltd.",
       "industry": "Chemicals",
       "price": 19440.0,
-      "turnover_cr": 236.94,
+      "turnover_cr": 236.86,
       "quant_score": 55,
       "rating": 3,
       "stars": "\u2b50\u2b50\u2b50",
@@ -40351,7 +40351,7 @@
           "high": 19670.0,
           "low": 19315.0,
           "close": 19440.0,
-          "volume": 38223
+          "volume": 37471
         }
       ]
     },
@@ -42679,7 +42679,7 @@
           "high": 1713.0,
           "low": 1664.1,
           "close": 1683.0,
-          "volume": 582751
+          "volume": 581955
         }
       ]
     },
@@ -43852,7 +43852,7 @@
       "name": "Bharat Dynamics Ltd.",
       "industry": "Capital Goods",
       "price": 1119.8,
-      "turnover_cr": 160.98,
+      "turnover_cr": 160.96,
       "quant_score": 55,
       "rating": 3,
       "stars": "\u2b50\u2b50\u2b50",
@@ -44231,7 +44231,7 @@
           "high": 1133.8,
           "low": 1113.8,
           "close": 1119.8,
-          "volume": 561627
+          "volume": 558941
         }
       ]
     },
@@ -49672,7 +49672,7 @@
       "name": "Anand Rathi Wealth Ltd.",
       "industry": "Financial Services",
       "price": 2480.0,
-      "turnover_cr": 73.99,
+      "turnover_cr": 73.96,
       "quant_score": 55,
       "rating": 3,
       "stars": "\u2b50\u2b50\u2b50",
@@ -49682,7 +49682,7 @@
       "width_pct": 0.398,
       "comp_ratio": "204%",
       "dist_tc_pct": 0.2,
-      "rvol": 0.38,
+      "rvol": 0.37,
       "rs_score": 15.77,
       "dma_50": 2356.71,
       "ema_20": 2450.7,
@@ -50051,7 +50051,7 @@
           "high": 2514.5,
           "low": 2475.2,
           "close": 2480.0,
-          "volume": 113728
+          "volume": 110804
         }
       ]
     },
@@ -52000,7 +52000,7 @@
       "name": "Acutaas Chemicals Ltd.",
       "industry": "Healthcare",
       "price": 4540.0,
-      "turnover_cr": 202.74,
+      "turnover_cr": 202.67,
       "quant_score": 55,
       "rating": 3,
       "stars": "\u2b50\u2b50\u2b50",
@@ -52379,7 +52379,7 @@
           "high": 4552.2,
           "low": 4455.0,
           "close": 4540.0,
-          "volume": 366667
+          "volume": 363874
         }
       ]
     },
@@ -53164,7 +53164,7 @@
       "name": "Navin Fluorine International Ltd.",
       "industry": "Chemicals",
       "price": 12005.0,
-      "turnover_cr": 212.5,
+      "turnover_cr": 212.43,
       "quant_score": 55,
       "rating": 3,
       "stars": "\u2b50\u2b50\u2b50",
@@ -53174,7 +53174,7 @@
       "width_pct": 0.679,
       "comp_ratio": "112%",
       "dist_tc_pct": 0.34,
-      "rvol": 0.59,
+      "rvol": 0.58,
       "rs_score": 42.5,
       "dma_50": 9927.81,
       "ema_20": 11319.45,
@@ -53543,7 +53543,7 @@
           "high": 12050.0,
           "low": 11717.0,
           "close": 12005.0,
-          "volume": 104182
+          "volume": 103059
         }
       ]
     },
@@ -67520,7 +67520,7 @@
       "name": "Container Corporation of India Ltd.",
       "industry": "Services",
       "price": 400.0,
-      "turnover_cr": 62.56,
+      "turnover_cr": 62.55,
       "quant_score": 45,
       "rating": 3,
       "stars": "\u2b50\u2b50\u2b50",
@@ -67899,7 +67899,7 @@
           "high": 404.0,
           "low": 399.0,
           "close": 400.0,
-          "volume": 460297
+          "volume": 456290
         }
       ]
     },
@@ -67908,7 +67908,7 @@
       "name": "Dabur India Ltd.",
       "industry": "Fast Moving Consumer Goods",
       "price": 380.3,
-      "turnover_cr": 66.73,
+      "turnover_cr": 66.72,
       "quant_score": 45,
       "rating": 3,
       "stars": "\u2b50\u2b50\u2b50",
@@ -68287,7 +68287,7 @@
           "high": 385.8,
           "low": 377.65,
           "close": 380.3,
-          "volume": 1392686
+          "volume": 1389782
         }
       ]
     },
@@ -70227,7 +70227,7 @@
           "high": 546.0,
           "low": 534.4,
           "close": 537.9,
-          "volume": 827439
+          "volume": 826758
         }
       ]
     },
@@ -81876,7 +81876,7 @@
       "name": "Delhivery Ltd.",
       "industry": "Services",
       "price": 459.15,
-      "turnover_cr": 131.01,
+      "turnover_cr": 130.98,
       "quant_score": 45,
       "rating": 3,
       "stars": "\u2b50\u2b50\u2b50",
@@ -82255,7 +82255,7 @@
           "high": 466.75,
           "low": 458.0,
           "close": 459.15,
-          "volume": 1039196
+          "volume": 1029607
         }
       ]
     },
@@ -83428,7 +83428,7 @@
       "name": "HDFC Asset Management Company Ltd.",
       "industry": "Financial Services",
       "price": 2620.0,
-      "turnover_cr": 176.57,
+      "turnover_cr": 176.43,
       "quant_score": 45,
       "rating": 3,
       "stars": "\u2b50\u2b50\u2b50",
@@ -83438,7 +83438,7 @@
       "width_pct": 0.524,
       "comp_ratio": "114%",
       "dist_tc_pct": 0.26,
-      "rvol": 0.85,
+      "rvol": 0.84,
       "rs_score": 13.8,
       "dma_50": 2563.62,
       "ema_20": 2664.04,
@@ -83807,7 +83807,7 @@
           "high": 2668.1,
           "low": 2613.3,
           "close": 2620.0,
-          "volume": 573944
+          "volume": 562722
         }
       ]
     },
@@ -101276,7 +101276,7 @@
       "name": "Cholamandalam Investment and Finance Company Ltd.",
       "industry": "Financial Services",
       "price": 1743.1,
-      "turnover_cr": 250.68,
+      "turnover_cr": 250.54,
       "quant_score": 42,
       "rating": 2,
       "stars": "\u2b50\u2b50",
@@ -101286,7 +101286,7 @@
       "width_pct": 0.017,
       "comp_ratio": "4%",
       "dist_tc_pct": 0.01,
-      "rvol": 0.97,
+      "rvol": 0.96,
       "rs_score": 6.66,
       "dma_50": 1719.75,
       "ema_20": 1756.99,
@@ -101655,7 +101655,7 @@
           "high": 1764.9,
           "low": 1722.2,
           "close": 1743.1,
-          "volume": 1398196
+          "volume": 1382318
         }
       ]
     },
@@ -102052,7 +102052,7 @@
       "name": "Bajaj Finserv Ltd.",
       "industry": "Financial Services",
       "price": 1823.7,
-      "turnover_cr": 180.9,
+      "turnover_cr": 180.71,
       "quant_score": 42,
       "rating": 2,
       "stars": "\u2b50\u2b50",
@@ -102062,7 +102062,7 @@
       "width_pct": 0.168,
       "comp_ratio": "44%",
       "dist_tc_pct": 0.08,
-      "rvol": 0.34,
+      "rvol": 0.31,
       "rs_score": 4.09,
       "dma_50": 1803.29,
       "ema_20": 1841.15,
@@ -102431,7 +102431,7 @@
           "high": 1829.6,
           "low": 1808.6,
           "close": 1823.7,
-          "volume": 332473
+          "volume": 311238
         }
       ]
     },
@@ -102828,7 +102828,7 @@
       "name": "Shree Cement Ltd.",
       "industry": "Construction Materials",
       "price": 21995.0,
-      "turnover_cr": 47.87,
+      "turnover_cr": 47.83,
       "quant_score": 40,
       "rating": 2,
       "stars": "\u2b50\u2b50",
@@ -102838,14 +102838,14 @@
       "width_pct": 0.362,
       "comp_ratio": "84%",
       "dist_tc_pct": 0.18,
-      "rvol": 1.82,
+      "rvol": 1.81,
       "rs_score": -0.79,
       "dma_50": 23894.6,
       "ema_20": 23475.17,
       "confluence": "Triple Bearish \u2744\ufe0f",
       "bias": "Below CPR (Bearish) \ud83d\udd34",
       "relation": "Overlapping",
-      "reasons": "Triple Bearish (D+W+M), Institutional Volume (1.82x)",
+      "reasons": "Triple Bearish (D+W+M), Institutional Volume (1.81x)",
       "daily": {
         "pivot": 22075.0,
         "bc": 22115.0,
@@ -103207,7 +103207,7 @@
           "high": 22350.0,
           "low": 21880.0,
           "close": 21995.0,
-          "volume": 39688
+          "volume": 39336
         }
       ]
     },
@@ -105156,7 +105156,7 @@
       "name": "Astral Ltd.",
       "industry": "Capital Goods",
       "price": 1132.0,
-      "turnover_cr": 48.16,
+      "turnover_cr": 48.09,
       "quant_score": 40,
       "rating": 2,
       "stars": "\u2b50\u2b50",
@@ -105166,14 +105166,14 @@
       "width_pct": 0.815,
       "comp_ratio": "213%",
       "dist_tc_pct": 0.41,
-      "rvol": 2.73,
+      "rvol": 2.7,
       "rs_score": -17.31,
       "dma_50": 1289.05,
       "ema_20": 1218.93,
       "confluence": "Triple Bearish \u2744\ufe0f",
       "bias": "Below CPR (Bearish) \ud83d\udd34",
       "relation": "Lower CPR \ud83d\udd3d",
-      "reasons": "Triple Bearish (D+W+M), Institutional Volume (2.73x)",
+      "reasons": "Triple Bearish (D+W+M), Institutional Volume (2.7x)",
       "daily": {
         "pivot": 1141.3,
         "bc": 1145.95,
@@ -105535,7 +105535,7 @@
           "high": 1171.7,
           "low": 1120.2,
           "close": 1132.0,
-          "volume": 1159955
+          "volume": 1147081
         }
       ]
     },
@@ -114080,7 +114080,7 @@
       "name": "Godrej Properties Ltd.",
       "industry": "Realty",
       "price": 1780.0,
-      "turnover_cr": 134.99,
+      "turnover_cr": 134.96,
       "quant_score": 37,
       "rating": 2,
       "stars": "\u2b50\u2b50",
@@ -114090,7 +114090,7 @@
       "width_pct": 0.799,
       "comp_ratio": "129%",
       "dist_tc_pct": 0.4,
-      "rvol": 0.26,
+      "rvol": 0.25,
       "rs_score": 6.6,
       "dma_50": 1778.82,
       "ema_20": 1841.34,
@@ -114459,7 +114459,7 @@
           "high": 1823.0,
           "low": 1780.0,
           "close": 1780.0,
-          "volume": 196524
+          "volume": 192694
         }
       ]
     },
@@ -116796,7 +116796,7 @@
       "name": "Bajaj Auto Ltd.",
       "industry": "Automobile and Auto Components",
       "price": 10385.0,
-      "turnover_cr": 409.32,
+      "turnover_cr": 409.1,
       "quant_score": 35,
       "rating": 2,
       "stars": "\u2b50\u2b50",
@@ -116806,7 +116806,7 @@
       "width_pct": 0.241,
       "comp_ratio": "52%",
       "dist_tc_pct": 0.12,
-      "rvol": 0.62,
+      "rvol": 0.61,
       "rs_score": -5.8,
       "dma_50": 10474.98,
       "ema_20": 10421.26,
@@ -117175,7 +117175,7 @@
           "high": 10420.0,
           "low": 10275.0,
           "close": 10385.0,
-          "volume": 243107
+          "volume": 238829
         }
       ]
     },
@@ -134247,7 +134247,7 @@
           "high": 1629.6,
           "low": 1605.0,
           "close": 1622.0,
-          "volume": 149329
+          "volume": 148919
         }
       ]
     },
@@ -145508,7 +145508,7 @@
       "name": "Alkem Laboratories Ltd.",
       "industry": "Healthcare",
       "price": 5275.5,
-      "turnover_cr": 66.52,
+      "turnover_cr": 66.49,
       "quant_score": 25,
       "rating": 2,
       "stars": "\u2b50\u2b50",
@@ -145518,7 +145518,7 @@
       "width_pct": 0.371,
       "comp_ratio": "84%",
       "dist_tc_pct": 0.19,
-      "rvol": 0.69,
+      "rvol": 0.68,
       "rs_score": 1.94,
       "dma_50": 5167.5,
       "ema_20": 5216.55,
@@ -145887,7 +145887,7 @@
           "high": 5340.0,
           "low": 5270.0,
           "close": 5275.5,
-          "volume": 86712
+          "volume": 85620
         }
       ]
     },
@@ -157924,7 +157924,7 @@
       "name": "Nippon Life India Asset Management Ltd.",
       "industry": "Financial Services",
       "price": 972.0,
-      "turnover_cr": 114.28,
+      "turnover_cr": 114.24,
       "quant_score": 25,
       "rating": 2,
       "stars": "\u2b50\u2b50",
@@ -157934,7 +157934,7 @@
       "width_pct": 0.58,
       "comp_ratio": "92%",
       "dist_tc_pct": 0.29,
-      "rvol": 0.6,
+      "rvol": 0.59,
       "rs_score": -10.24,
       "dma_50": 1011.36,
       "ema_20": 1003.77,
@@ -158303,7 +158303,7 @@
           "high": 991.0,
           "low": 970.0,
           "close": 972.0,
-          "volume": 702712
+          "volume": 694296
         }
       ]
     },
@@ -160252,7 +160252,7 @@
       "name": "Asian Paints Ltd.",
       "industry": "Consumer Durables",
       "price": 2470.0,
-      "turnover_cr": 202.66,
+      "turnover_cr": 202.5,
       "quant_score": 25,
       "rating": 2,
       "stars": "\u2b50\u2b50",
@@ -160262,7 +160262,7 @@
       "width_pct": 0.654,
       "comp_ratio": "191%",
       "dist_tc_pct": 0.33,
-      "rvol": 0.35,
+      "rvol": 0.33,
       "rs_score": 2.31,
       "dma_50": 2489.38,
       "ema_20": 2545.81,
@@ -160631,7 +160631,7 @@
           "high": 2524.0,
           "low": 2464.8,
           "close": 2470.0,
-          "volume": 284464
+          "volume": 271302
         }
       ]
     },
@@ -162968,7 +162968,7 @@
       "name": "Cummins India Ltd.",
       "industry": "Capital Goods",
       "price": 4219.7,
-      "turnover_cr": 204.6,
+      "turnover_cr": 204.52,
       "quant_score": 25,
       "rating": 2,
       "stars": "\u2b50\u2b50",
@@ -162978,7 +162978,7 @@
       "width_pct": 0.695,
       "comp_ratio": "147%",
       "dist_tc_pct": 0.35,
-      "rvol": 0.56,
+      "rvol": 0.55,
       "rs_score": -13.09,
       "dma_50": 4331.58,
       "ema_20": 4271.92,
@@ -163347,7 +163347,7 @@
           "high": 4323.0,
           "low": 4205.0,
           "close": 4219.7,
-          "volume": 272112
+          "volume": 268379
         }
       ]
     },
@@ -170728,7 +170728,7 @@
       "name": "JSW Energy Ltd.",
       "industry": "Power",
       "price": 475.1,
-      "turnover_cr": 118.25,
+      "turnover_cr": 118.22,
       "quant_score": 25,
       "rating": 2,
       "stars": "\u2b50\u2b50",
@@ -171107,7 +171107,7 @@
           "high": 490.5,
           "low": 474.45,
           "close": 475.1,
-          "volume": 925841
+          "volume": 913295
         }
       ]
     },
